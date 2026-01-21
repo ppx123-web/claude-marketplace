@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.log
+*.lock
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.sublime-*
+
+# Cache & State
+data/
+browser_state/
+Cache/
+Code Cache/
+*.cache
+
+# Temporary
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Development artifacts
+scripts/
+examples/
+references/
+specs/
+
+# OS
+Thumbs.db
+.DS_Store

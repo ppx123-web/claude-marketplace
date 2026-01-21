@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "choi",
+  "version": "2.0.0",
+  "description": "Domain-focused Claude Code plugins for development, research, and productivity",
+  "owner": {
+    "name": "ppx123-web",
+    "email": "ppx123-web@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "development",
+      "description": "Architecture advisors, code design agents, and development tools",
+      "source": "./plugins/development",
+      "category": "development"
+    },
+    {
+      "name": "research",
+      "description": "Paper analysis, arXiv search, and academic research tools",
+      "source": "./plugins/research",
+      "category": "research"
+    },
+    {
+      "name": "productivity",
+      "description": "Configuration management, note-taking, and productivity utilities",
+      "source": "./plugins/productivity",
+      "category": "productivity"
+    }
+  ]
+}
